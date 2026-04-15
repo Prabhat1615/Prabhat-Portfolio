@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prabhat1615.github.io/Prabhat-Portfolio" target="_blank">Demo</a> •
+  <a href="https://prabhat-portfolio-lake.vercel.app/" target="_blank">Demo</a> •
   <a href="#features-sparkles">Features</a> •
   <a href="#installation-arrow_down">Installation</a> •
   <a href="#usage-joystick">Usage</a> •
@@ -39,8 +39,8 @@ A professional portfolio template built with **Next.js 16**, **React 19**, and *
 </p>
 
 <p align="center">
-  <a href="https://abusaid.netlify.app/" target="_blank">
-    <strong>🚀 View Live Demo</strong>
+  <a href="https://prabhat-portfolio-lake.vercel.app/" target="_blank">
+    <strong>View Live Demo</strong>
   </a>
 </p>
 
