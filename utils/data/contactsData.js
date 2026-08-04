@@ -1,5 +1,5 @@
 export const contactsData = {
-    email: 'prabhatkumar958873@gmail.com',
+    email: '1615.kumarprabhat@gmail.com',
     phone: '+91 7903789402',
     address: 'Jamshedpur, India',
     github: 'https://github.com/Prabhat1615',
